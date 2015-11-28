@@ -19,7 +19,7 @@ collation-server               = utf8_unicode_ci
 #
 [galera]
 wsrep_provider=/usr/lib64/galera/libgalera_smm.so 
-wsrep_cluster_address="gcomm://"
+wsrep_cluster_address="gcomm://192.168.56.10,192.168.56.11,192.168.56.12"
 binlog_format=row
 default_storage_engine=InnoDB
 innodb_autoinc_lock_mode=2
@@ -27,7 +27,7 @@ bind-address=0.0.0.0
 wsrep_cluster_name="MariaDB_Cluster"
 wsrep_node_address="192.168.56.10"
 wsrep_sst_method=rsync                                           
-wsrep_sst_auth=cluster:qwer1234
+wsrep_sst_auth=cluster:changeit
 
 # Mandatory settings
 #wsrep_provider=
