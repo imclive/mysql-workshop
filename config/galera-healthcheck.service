@@ -1,0 +1,20 @@
+[Unit]
+Description=MariaDB Galera Cluster HTTP Healthcheck Sidecar
+After=network.target mariadb.service
+Wants=mariadb.service
+
+[Service]
+Type=simple
+User=galera_hc
+Group=galera_hc
+SupplementaryGroups=mysql
+Environment="HC_PORT=9200"
+Environment="HC_DB_USER=galera_hc"
+ExecStart=/usr/bin/python3 /usr/local/bin/galera-healthcheck.py
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,7 @@
+[mariadb]
+name = MariaDB 11.8 LTS
+baseurl = https://rpm.mariadb.org/11.8/rhel/$releasever/$basearch
+module_hotfixes = 1
+gpgkey = https://rpm.mariadb.org/RPM-GPG-KEY-MariaDB
+gpgcheck = 1
+enabled = 1

@@ -1,0 +1,10 @@
+# Vagrant
+.vagrant/
+*.box
+
+# Backup & temporary files
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
